@@ -1,0 +1,9 @@
+{
+  "models": [
+    "lungs.glb",
+    "bronchi.glb",
+    "alveoli.glb",
+    "respiratory_system.glb"
+  ],
+  "description": "These are placeholder files for 3D models. The actual models would be generated using the script in scripts/generate-placeholder-models.js"
+}
